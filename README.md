@@ -10,13 +10,17 @@ I'm passionate about applying engineering principles to real-world problems, par
 
 ## 🔧 Technical Skills & Interests
 
-- **Programming:** C, Python, MATLAB, Java
-- **Embedded Systems:** STM32 microcontrollers, sensors, actuators, PWM
-- **Digital Systems:** VHDL, digital logic, image processing
-- **Control Engineering:** System modeling, feedback control, stability analysis
-- **Robotics:** Dynamics, kinematics, simulation
-- **Tools:** MATLAB, Simulink, Simscape Multibody,
-- 
+- **Programming:** C, Embedded C, Python, MATLAB, Java
+- **Embedded Systems:** STM32, FreeRTOS, Sensors, Actuators, PWM
+- **Control Engineering:** PID Control, Optimal Control, State-Space Modeling, Stability Analysis
+- **Robotics:** Kinematics, Dynamics, Multibody Simulation
+- **Finite Element Analysis:** ANSYS Mechanical, Thermal Analysis, Structural Analysis, Mesh Convergence
+- **Industrial Automation:** Siemens TIA Portal, PLC Programming, Pneumatics, Festo FluidSIM
+- **Digital Systems:** VHDL, Digital Logic, Image Processing
+- **Mechanical Design:** SolidWorks, CAD, CAE
+- **Simulation Tools:** MATLAB, Simulink, Simscape Multibody
+- **Development Tools:** Git, GitHub, VS Code
+
    ## 🚀 Featured Projects
 
 ### 🔋 EV Battery Adhesive — Thermomechanical Analysis
