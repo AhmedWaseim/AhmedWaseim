@@ -15,41 +15,52 @@ I'm passionate about applying engineering principles to real-world problems, par
 - **Digital Systems:** VHDL, digital logic, image processing
 - **Control Engineering:** System modeling, feedback control, stability analysis
 - **Robotics:** Dynamics, kinematics, simulation
-- **Tools:** MATLAB, Simulink, Simscape Multibody, Git, GitHub
+- **Tools:** MATLAB, Simulink, Simscape Multibody, Git, ## 🚀 Featured Projects
 
-## 🚀 Featured Projects
+### 🔋 EV Battery Adhesive — Thermomechanical Analysis
+
+Bachelor's thesis completed at Duale Hochschule Baden-Württemberg (DHBW), Germany, from February to July 2026.
+
+Investigated the thermomechanical behavior of adhesive joints in electric vehicle battery cooling systems through finite element analysis, parametric studies, mesh convergence analysis and experimental comparison.
+
+**Final Grade: 98%**
+
+**Technologies:** ANSYS Mechanical, FEA, CAE, Thermal Analysis, Structural Simulation, Automotive Engineering
+
+[🔗 View Project](https://github.com/AhmedWaseim/EV-Battery-Adhesive-Thermomechanical-Analysis)
 
 ### 🚂 STM32 Smart Railway Crossing
 
-STM32-based smart railway crossing system featuring embedded C, automatic and manual control, ultrasonic sensing, PWM motor control, and a servo-operated gate.
+STM32-based railway crossing demonstrator featuring embedded C, automatic and manual control, ultrasonic sensing, PWM motor control and a servo-operated gate.
 
-**Technologies:** STM32, Embedded C, Sensors, PWM, Embedded Systems
+**Technologies:** STM32, Embedded C, Sensors, PWM
 
 [🔗 View Project](https://github.com/AhmedWaseim/STM32-Smart-Railway-Crossing)
 
 ### ⚙️ Automated Can Crusher System
 
-Individual mechatronics engineering project combining SolidWorks mechanical design, Festo FluidSIM electropneumatic automation, and electrical control logic.
+Individual mechatronics engineering project combining mechanical design, electropneumatic automation and electrical control logic.
 
-**Technologies:** SolidWorks, Festo FluidSIM, Pneumatics, Sensors, Automation
+**Technologies:** SolidWorks, Festo FluidSIM, Pneumatics, Industrial Automation
 
 [🔗 View Project](https://github.com/AhmedWaseim/Automated-Can-Crusher-System)
 
 ### 🖥️ VHDL Edge Detection System
 
-VHDL-based edge detection system for processing a 10×10 grayscale image, featuring digital image processing and coordinate output through seven-segment displays.
+Digital image processing system implementing gradient-based edge detection on a 10×10 grayscale image with seven-segment display output.
 
-**Technologies:** VHDL, Digital Logic, Image Processing, Hardware Design
+**Technologies:** VHDL, Digital Logic, Image Processing
 
 [🔗 View Project](https://github.com/AhmedWaseim/VHDL-Edge-Detection-System)
 
-### 🐍 FSM Application — Python
+### 🐍 FSM Application
 
-Python-based project exploring finite-state machine concepts and state-driven program logic.
+Python-based application implementing finite-state machine concepts and state-driven program logic.
 
-**Technologies:** Python, Finite-State Machines, State Transitions
+**Technologies:** Python, Finite-State Machines
 
 [🔗 View Project](https://github.com/AhmedWaseim/fsm-application)
+
 ## 🎓 Education
 
 ### M.Sc. Engineering Cybernetics
