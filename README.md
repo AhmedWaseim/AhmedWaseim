@@ -15,7 +15,9 @@ I'm passionate about applying engineering principles to real-world problems, par
 - **Digital Systems:** VHDL, digital logic, image processing
 - **Control Engineering:** System modeling, feedback control, stability analysis
 - **Robotics:** Dynamics, kinematics, simulation
-- **Tools:** MATLAB, Simulink, Simscape Multibody, Git, ## 🚀 Featured Projects
+- **Tools:** MATLAB, Simulink, Simscape Multibody,
+- 
+   ## 🚀 Featured Projects
 
 ### 🔋 EV Battery Adhesive — Thermomechanical Analysis
 
